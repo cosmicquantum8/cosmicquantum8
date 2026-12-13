@@ -1,0 +1,8 @@
+{
+  "name": "Re FinBio Studio",
+  "description": "สร้างคลิปแนวตั้ง 1 นาทีเล่าประวัติบุคคลในวงการคริปโตและการลงทุน พร้อมเช็กข้อเท็จจริง รูปฟรี Wikimedia Commons เครดิตอัตโนมัติ ไดคัทตัวบุคคล แผนที่ดาวเทียม พากย์เสียงไทย ซับไตเติล และเรนเดอร์ MP4 1080p",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

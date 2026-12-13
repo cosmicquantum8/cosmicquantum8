@@ -1,0 +1,61 @@
+[Script Info]
+Title: Vitalik Buterin
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ThaiSub,Noto Sans Thai,56,&H00FFFFFF,&H0000BFFF,&H000B0D11,&H900B0D11,-1,0,0,0,100,100,0,0,1,4,2,2,72,140,370,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.33,ThaiSub,,0,0,0,,รู้ไหมครับว่าเครือข่ายค
+Dialogue: 0,0:00:01.33,0:00:02.60,ThaiSub,,0,0,0,,ริปโตมูลค่าหลายแสนล้าน
+Dialogue: 0,0:00:02.60,0:00:03.99,ThaiSub,,0,0,0,,ดอลลาร์ เกิดจากไอเดียของ
+Dialogue: 0,0:00:03.99,0:00:05.32,ThaiSub,,0,0,0,,เด็กหนุ่มวัยสิบเก้าปีคน
+Dialogue: 0,0:00:05.32,0:00:05.50,ThaiSub,,0,0,0,,นี้
+Dialogue: 0,0:00:05.50,0:00:07.00,ThaiSub,,0,0,0,,วิทาลิก บูเทอริน เกิดที่
+Dialogue: 0,0:00:07.00,0:00:08.31,ThaiSub,,0,0,0,,รัสเซียในปี 1994 ก่อน
+Dialogue: 0,0:00:08.31,0:00:09.75,ThaiSub,,0,0,0,,ย้ายตามครอบครัวไปเติบโต
+Dialogue: 0,0:00:09.75,0:00:11.12,ThaiSub,,0,0,0,,ที่เมืองโตรอนโต ประเทศ
+Dialogue: 0,0:00:11.12,0:00:11.50,ThaiSub,,0,0,0,,แคนาดา
+Dialogue: 0,0:00:11.50,0:00:12.87,ThaiSub,,0,0,0,,ตอนอายุสิบเจ็ดปี เขาได้
+Dialogue: 0,0:00:12.87,0:00:14.24,ThaiSub,,0,0,0,,รู้จักบิตคอยน์จากคุณพ่อ
+Dialogue: 0,0:00:14.24,0:00:15.55,ThaiSub,,0,0,0,,และร่วมก่อตั้ง Bitcoin
+Dialogue: 0,0:00:15.55,0:00:16.68,ThaiSub,,0,0,0,,Magazine เพื่อเขียน
+Dialogue: 0,0:00:16.68,0:00:18.00,ThaiSub,,0,0,0,,บทความเจาะลึกเทคโนโลยี
+Dialogue: 0,0:00:18.00,0:00:19.67,ThaiSub,,0,0,0,,วิทาลิกมองว่าบล็อกเชนควร
+Dialogue: 0,0:00:19.67,0:00:21.13,ThaiSub,,0,0,0,,รันโปรแกรมได้ทุกอย่าง
+Dialogue: 0,0:00:21.13,0:00:22.46,ThaiSub,,0,0,0,,จึงเขียนไวท์เปเปอร์
+Dialogue: 0,0:00:22.46,0:00:24.00,ThaiSub,,0,0,0,,Ethereum ในปลายปี 2013
+Dialogue: 0,0:00:24.00,0:00:25.51,ThaiSub,,0,0,0,,จากไอเดียบนกระดาษ สู่การ
+Dialogue: 0,0:00:25.51,0:00:27.03,ThaiSub,,0,0,0,,ตั้งมูลนิธิ Ethereum ที่
+Dialogue: 0,0:00:27.03,0:00:28.48,ThaiSub,,0,0,0,,เมืองซุก สวิตเซอร์แลนด์
+Dialogue: 0,0:00:28.48,0:00:29.99,ThaiSub,,0,0,0,,จนกลายเป็น Crypto Valley
+Dialogue: 0,0:00:29.99,0:00:30.50,ThaiSub,,0,0,0,,ระดับโลก
+Dialogue: 0,0:00:30.50,0:00:31.87,ThaiSub,,0,0,0,,ปี 2014 เขาคว้าทุน Thiel
+Dialogue: 0,0:00:31.87,0:00:33.12,ThaiSub,,0,0,0,,Fellowship มูลค่าหนึ่ง
+Dialogue: 0,0:00:33.12,0:00:34.38,ThaiSub,,0,0,0,,แสนดอลลาร์ และตัดสินใจ
+Dialogue: 0,0:00:34.38,0:00:35.64,ThaiSub,,0,0,0,,พักการเรียนมหาวิทยาลัย
+Dialogue: 0,0:00:35.64,0:00:36.50,ThaiSub,,0,0,0,,เพื่อลุยเต็มตัว
+Dialogue: 0,0:00:36.50,0:00:37.81,ThaiSub,,0,0,0,,กรกฎาคม 2015 Ethereum
+Dialogue: 0,0:00:37.81,0:00:39.25,ThaiSub,,0,0,0,,เปิดตัวสำเร็จ จุดประกาย
+Dialogue: 0,0:00:39.25,0:00:40.56,ThaiSub,,0,0,0,,ทั้ง DeFi NFT และระบบ
+Dialogue: 0,0:00:40.56,0:00:42.06,ThaiSub,,0,0,0,,สัญญาอัจฉริยะที่นักลงทุน
+Dialogue: 0,0:00:42.06,0:00:43.00,ThaiSub,,0,0,0,,ทั่วโลกจับตามอง
+Dialogue: 0,0:00:43.00,0:00:44.34,ThaiSub,,0,0,0,,บนเวทีสัมมนานานาชาติ วิ
+Dialogue: 0,0:00:44.34,0:00:45.73,ThaiSub,,0,0,0,,ทาลิกย้ำเสมอว่าเทคโนโลยี
+Dialogue: 0,0:00:45.73,0:00:46.78,ThaiSub,,0,0,0,,ต้องกระจายศูนย์และ
+Dialogue: 0,0:00:46.78,0:00:48.06,ThaiSub,,0,0,0,,โปร่งใส ไม่ใช่แค่กระแส
+Dialogue: 0,0:00:48.06,0:00:49.00,ThaiSub,,0,0,0,,เก็งกำไรระยะสั้น
+Dialogue: 0,0:00:49.00,0:00:50.48,ThaiSub,,0,0,0,,ปี 2022 Ethereum เปลี่ยน
+Dialogue: 0,0:00:50.48,0:00:51.84,ThaiSub,,0,0,0,,ผ่านสู่ Proof of Stake
+Dialogue: 0,0:00:51.84,0:00:53.14,ThaiSub,,0,0,0,,ลดการใช้พลังงานลงกว่า
+Dialogue: 0,0:00:53.14,0:00:54.50,ThaiSub,,0,0,0,,เก้าสิบเก้าเปอร์เซ็นต์
+Dialogue: 0,0:00:54.50,0:00:55.50,ThaiSub,,0,0,0,,เรื่องราวของวิทาลิก
+Dialogue: 0,0:00:55.50,0:00:56.66,ThaiSub,,0,0,0,,พิสูจน์ว่า นวัตกรรมที่
+Dialogue: 0,0:00:56.66,0:00:57.93,ThaiSub,,0,0,0,,แก้ปัญหาโครงสร้างพื้นฐาน
+Dialogue: 0,0:00:57.93,0:00:58.99,ThaiSub,,0,0,0,,ได้จริง คือรากฐานของ
+Dialogue: 0,0:00:58.99,0:01:00.00,ThaiSub,,0,0,0,,มูลค่าในระยะยาวครับ
